@@ -34,7 +34,11 @@ import { Footer, Home,About,Contact,Github, githubInfoLoder } from './Components
 
 const router = createBrowserRouter(
   createRoutesFromElements(
-    <Route path='/' element ={}>
+    <Route path='/' element ={<Layout/>}>
+      <Route path='' element ={<Home/>}/>
+      <Route path='about' element={<About/>} />
+      <Route path='Contact' element ={<Contact/>} />
+      <Route loader={githubInfoLoder} path='Github' element = {<Github/>} />
 
     </Route>
   )
